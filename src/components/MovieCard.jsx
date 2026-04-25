@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import "./MovieCard.css";
 
 function Stars({ note }) {
@@ -17,7 +18,7 @@ function MovieCard({ movie }) {
   const [imgError, setImgError] = useState(false);
 
   return (
-    <div className="movie-card">
+    <Link to={`/movie/${movie.id}`} className="movie-card" style={{ textDecoration: "none" }}>
       <div className="movie-card__poster">
         {imgError || !movie.posterURL ? (
           <div className="movie-card__poster-placeholder">🎬</div>
@@ -40,7 +41,7 @@ function MovieCard({ movie }) {
           <span className="movie-card__rating-num">{movie.note}/5</span>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
 

@@ -1,7 +1,7 @@
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.45);
+  background: rgba(0, 0, 0, 0.5);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -10,12 +10,13 @@
 }
 
 .modal {
-  background: #fff;
+  background: var(--bg);
+  border: 1px solid var(--border);
   border-radius: 14px;
   width: 100%;
   max-width: 460px;
   padding: 24px;
-  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.2);
+  box-shadow: var(--shadow);
 }
 
 .modal__header {
@@ -28,7 +29,7 @@
 .modal__title {
   font-size: 18px;
   font-weight: 600;
-  color: #111;
+  color: var(--text-h);
   margin: 0;
 }
 
@@ -36,14 +37,14 @@
   background: none;
   border: none;
   font-size: 18px;
-  color: #aaa;
+  color: var(--text);
   cursor: pointer;
   padding: 4px;
   line-height: 1;
 }
 
 .modal__close:hover {
-  color: #333;
+  color: var(--text-h);
 }
 
 /* Form */
@@ -55,7 +56,7 @@
   display: block;
   font-size: 13px;
   font-weight: 500;
-  color: #555;
+  color: var(--text);
   margin-bottom: 6px;
 }
 
@@ -63,17 +64,19 @@
   width: 100%;
   padding: 9px 12px;
   font-size: 14px;
-  border: 1px solid #ddd;
+  border: 1px solid var(--border);
   border-radius: 8px;
-  color: #222;
+  background: var(--bg);
+  color: var(--text-h);
   outline: none;
-  transition: border-color 0.15s;
+  transition: border-color 0.15s, box-shadow 0.15s;
   font-family: inherit;
   box-sizing: border-box;
 }
 
 .form-input:focus {
-  border-color: #888;
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 3px var(--accent-bg);
 }
 
 .form-input--textarea {
@@ -104,7 +107,7 @@
   background: none;
   border: none;
   font-size: 26px;
-  color: #ddd;
+  color: var(--border);
   cursor: pointer;
   padding: 0;
   line-height: 1;
@@ -121,7 +124,7 @@
 
 .rating-picker__label {
   font-size: 13px;
-  color: #888;
+  color: var(--text);
   margin-left: 6px;
 }
 
@@ -144,20 +147,23 @@
 }
 
 .btn--secondary {
-  background: #f5f5f5;
-  color: #333;
-  border-color: #ddd;
+  background: var(--code-bg);
+  color: var(--text);
+  border-color: var(--border);
 }
 
 .btn--secondary:hover {
-  background: #eee;
+  background: var(--accent-bg);
+  color: var(--accent);
+  border-color: var(--accent-border);
 }
 
 .btn--primary {
-  background: #111;
+  background: var(--accent);
   color: #fff;
+  border-color: var(--accent);
 }
 
 .btn--primary:hover {
-  opacity: 0.8;
+  opacity: 0.85;
 }
