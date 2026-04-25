@@ -1,0 +1,21 @@
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.movie-list__empty {
+  text-align: center;
+  padding: 60px 0;
+  color: #aaa;
+}
+
+.movie-list__empty span {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.movie-list__empty p {
+  font-size: 15px;
+}
